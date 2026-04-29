@@ -1,0 +1,322 @@
+{
+    "spectrometer_calibration": {
+        "metadata": {
+            "model": "OCEAN-FX-XR1-ES",
+            "serial_number": "OFX01405",
+            "bandwidth": "156 - 1039 nm",
+            "grating": "GRATING_#XR1 - 500 line/mm blazed at 250nm"
+        },
+        "calibration_coefficients": {
+            "first_coefficient": 0.4752348695,
+            "second_coefficient": -2.87079e-05,
+            "third_coefficient": -8.17267e-11,
+            "intercept": 156.5182388,
+            "regression_fit": 0.9999985695
+        },
+        "calibration_peaks": [
+            {
+                "wavelength_nm": 296.728,
+                "pixel": 300,
+                "predicted_wavelength_nm": 296.706,
+                "delta_lambda_nm": 0.022
+            },
+            {
+                "wavelength_nm": 302.15,
+                "pixel": 312,
+                "predicted_wavelength_nm": 302.158,
+                "delta_lambda_nm": -0.008
+            },
+            {
+                "wavelength_nm": 313.155,
+                "pixel": 336,
+                "predicted_wavelength_nm": 312.823,
+                "delta_lambda_nm": 0.332
+            },
+            {
+                "wavelength_nm": 334.148,
+                "pixel": 383,
+                "predicted_wavelength_nm": 334.175,
+                "delta_lambda_nm": -0.027
+            },
+            {
+                "wavelength_nm": 365.015,
+                "pixel": 452,
+                "predicted_wavelength_nm": 365.244,
+                "delta_lambda_nm": -0.229
+            },
+            {
+                "wavelength_nm": 404.656,
+                "pixel": 540,
+                "predicted_wavelength_nm": 404.885,
+                "delta_lambda_nm": -0.229
+            },
+            {
+                "wavelength_nm": 435.834,
+                "pixel": 611,
+                "predicted_wavelength_nm": 435.97,
+                "delta_lambda_nm": -0.136
+            },
+            {
+                "wavelength_nm": 546.074,
+                "pixel": 865,
+                "predicted_wavelength_nm": 546.232,
+                "delta_lambda_nm": -0.158
+            },
+            {
+                "wavelength_nm": 585.249,
+                "pixel": 958,
+                "predicted_wavelength_nm": 585.195,
+                "delta_lambda_nm": 0.054
+            },
+            {
+                "wavelength_nm": 588.189,
+                "pixel": 965,
+                "predicted_wavelength_nm": 588.178,
+                "delta_lambda_nm": 0.011
+            },
+            {
+                "wavelength_nm": 594.483,
+                "pixel": 980,
+                "predicted_wavelength_nm": 594.465,
+                "delta_lambda_nm": 0.018
+            },
+            {
+                "wavelength_nm": 597.553,
+                "pixel": 987,
+                "predicted_wavelength_nm": 597.408,
+                "delta_lambda_nm": 0.145
+            },
+            {
+                "wavelength_nm": 607.433,
+                "pixel": 1011,
+                "predicted_wavelength_nm": 607.41,
+                "delta_lambda_nm": 0.023
+            },
+            {
+                "wavelength_nm": 609.616,
+                "pixel": 1016,
+                "predicted_wavelength_nm": 609.494,
+                "delta_lambda_nm": 0.122
+            },
+            {
+                "wavelength_nm": 614.306,
+                "pixel": 1028,
+                "predicted_wavelength_nm": 614.503,
+                "delta_lambda_nm": -0.197
+            },
+            {
+                "wavelength_nm": 616.359,
+                "pixel": 1032,
+                "predicted_wavelength_nm": 616.096,
+                "delta_lambda_nm": 0.263
+            },
+            {
+                "wavelength_nm": 621.728,
+                "pixel": 1045,
+                "predicted_wavelength_nm": 621.8,
+                "delta_lambda_nm": -0.072
+            },
+            {
+                "wavelength_nm": 626.649,
+                "pixel": 1057,
+                "predicted_wavelength_nm": 626.528,
+                "delta_lambda_nm": 0.121
+            },
+            {
+                "wavelength_nm": 630.479,
+                "pixel": 1066,
+                "predicted_wavelength_nm": 630.517,
+                "delta_lambda_nm": -0.038
+            },
+            {
+                "wavelength_nm": 633.442,
+                "pixel": 1073,
+                "predicted_wavelength_nm": 633.441,
+                "delta_lambda_nm": 0.001
+            },
+            {
+                "wavelength_nm": 638.3,
+                "pixel": 1085,
+                "predicted_wavelength_nm": 638.135,
+                "delta_lambda_nm": 0.165
+            },
+            {
+                "wavelength_nm": 640.225,
+                "pixel": 1090,
+                "predicted_wavelength_nm": 640.144,
+                "delta_lambda_nm": 0.081
+            },
+            {
+                "wavelength_nm": 650.653,
+                "pixel": 1115,
+                "predicted_wavelength_nm": 650.448,
+                "delta_lambda_nm": 0.205
+            },
+            {
+                "wavelength_nm": 653.288,
+                "pixel": 1121,
+                "predicted_wavelength_nm": 653.245,
+                "delta_lambda_nm": 0.043
+            },
+            {
+                "wavelength_nm": 659.895,
+                "pixel": 1138,
+                "predicted_wavelength_nm": 659.839,
+                "delta_lambda_nm": 0.056
+            },
+            {
+                "wavelength_nm": 667.828,
+                "pixel": 1157,
+                "predicted_wavelength_nm": 667.677,
+                "delta_lambda_nm": 0.151
+            },
+            {
+                "wavelength_nm": 671.704,
+                "pixel": 1166,
+                "predicted_wavelength_nm": 671.649,
+                "delta_lambda_nm": 0.055
+            },
+            {
+                "wavelength_nm": 692.947,
+                "pixel": 1219,
+                "predicted_wavelength_nm": 692.88,
+                "delta_lambda_nm": 0.067
+            },
+            {
+                "wavelength_nm": 696.543,
+                "pixel": 1228,
+                "predicted_wavelength_nm": 696.536,
+                "delta_lambda_nm": 0.007
+            },
+            {
+                "wavelength_nm": 703.241,
+                "pixel": 1245,
+                "predicted_wavelength_nm": 703.34,
+                "delta_lambda_nm": -0.099
+            },
+            {
+                "wavelength_nm": 706.722,
+                "pixel": 1253,
+                "predicted_wavelength_nm": 706.876,
+                "delta_lambda_nm": -0.154
+            },
+            {
+                "wavelength_nm": 717.394,
+                "pixel": 1279,
+                "predicted_wavelength_nm": 717.364,
+                "delta_lambda_nm": 0.03
+            },
+            {
+                "wavelength_nm": 724.512,
+                "pixel": 1297,
+                "predicted_wavelength_nm": 724.567,
+                "delta_lambda_nm": -0.055
+            },
+            {
+                "wavelength_nm": 727.294,
+                "pixel": 1305,
+                "predicted_wavelength_nm": 727.459,
+                "delta_lambda_nm": -0.165
+            },
+            {
+                "wavelength_nm": 738.398,
+                "pixel": 1332,
+                "predicted_wavelength_nm": 738.582,
+                "delta_lambda_nm": -0.184
+            },
+            {
+                "wavelength_nm": 743.89,
+                "pixel": 1345,
+                "predicted_wavelength_nm": 743.708,
+                "delta_lambda_nm": 0.182
+            },
+            {
+                "wavelength_nm": 750.387,
+                "pixel": 1363,
+                "predicted_wavelength_nm": 750.59,
+                "delta_lambda_nm": -0.203
+            },
+            {
+                "wavelength_nm": 753.577,
+                "pixel": 1371,
+                "predicted_wavelength_nm": 753.773,
+                "delta_lambda_nm": -0.196
+            },
+            {
+                "wavelength_nm": 763.511,
+                "pixel": 1396,
+                "predicted_wavelength_nm": 763.618,
+                "delta_lambda_nm": -0.107
+            },
+            {
+                "wavelength_nm": 772.376,
+                "pixel": 1418,
+                "predicted_wavelength_nm": 772.581,
+                "delta_lambda_nm": -0.205
+            },
+            {
+                "wavelength_nm": 794.818,
+                "pixel": 1475,
+                "predicted_wavelength_nm": 794.922,
+                "delta_lambda_nm": -0.104
+            },
+            {
+                "wavelength_nm": 800.616,
+                "pixel": 1490,
+                "predicted_wavelength_nm": 800.727,
+                "delta_lambda_nm": -0.111
+            },
+            {
+                "wavelength_nm": 811.531,
+                "pixel": 1518,
+                "predicted_wavelength_nm": 811.367,
+                "delta_lambda_nm": 0.164
+            },
+            {
+                "wavelength_nm": 826.452,
+                "pixel": 1557,
+                "predicted_wavelength_nm": 826.388,
+                "delta_lambda_nm": 0.064
+            },
+            {
+                "wavelength_nm": 842.465,
+                "pixel": 1598,
+                "predicted_wavelength_nm": 842.198,
+                "delta_lambda_nm": 0.267
+            },
+            {
+                "wavelength_nm": 852.144,
+                "pixel": 1623,
+                "predicted_wavelength_nm": 852.028,
+                "delta_lambda_nm": 0.116
+            },
+            {
+                "wavelength_nm": 866.794,
+                "pixel": 1663,
+                "predicted_wavelength_nm": 866.886,
+                "delta_lambda_nm": -0.092
+            },
+            {
+                "wavelength_nm": 912.297,
+                "pixel": 1784,
+                "predicted_wavelength_nm": 912.365,
+                "delta_lambda_nm": -0.068
+            },
+            {
+                "wavelength_nm": 922.45,
+                "pixel": 1811,
+                "predicted_wavelength_nm": 922.375,
+                "delta_lambda_nm": 0.075
+            }
+        ],
+        "stray_light_measurements": {
+            "holmium_oxide_444nm": 1.53,
+            "yellow_dye": 2.68,
+            "blue_dye": 2.59,
+            "molybdate": 1.44,
+            "og550_filter": 2.38,
+            "rg850_filter": 3.21,
+            "fg3_filter": 1.28
+        }
+    }
+}
